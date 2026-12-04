@@ -2,4 +2,4 @@
 
 # Name: Rifat Rahman
 
-# Run command: aggregate.py
+# Run command: python aggregate.py
